@@ -1,0 +1,4 @@
+﻿# FRECUENCIA
+
+Proyecto en equipo.
+
